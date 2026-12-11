@@ -1,0 +1,16 @@
+Subject: Urgent: Verify Your Bank Account
+
+From: security-alert@sbibank.com
+
+Dear Customer,
+
+We have detected unusual activity in your bank account. Your account will be blocked within 24 hours unless you verify your details.
+
+Click the link below to restore access:
+
+http://sbi.com/verify-account
+
+Please enter your account details, password, and OTP.
+
+Regards,
+Bank Security Team
